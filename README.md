@@ -32,7 +32,7 @@ Goal:
 📧 Email: [himashakashmira7@gmail.com](mailto:himashakashmira7@gmail.com)
 
 🌐 Portfolio:
-https://himakash-portfolio-g14o.vercel.app/
+https://himakash-portfolio.vercel.app/
 
 </td>
 
